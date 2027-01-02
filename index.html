@@ -2429,9 +2429,70 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "27. Dec. 2026, 15:42 Uhr";
+const SNAP_DATE = "2. Jan. 2027, 05:01 Uhr";
 const SNAP_STATUS = "neu";
-const STUDIES = [];
+const STUDIES = [
+  {
+    journal:"PLoS One", year:"2026", pmid:"43253408",
+    author:"Hu G et al.", pubdate:"29.12.2026",
+    added:"29.12.2026", doi:"10.1371/journal.pone.0364303",
+    pubtype:["Journal Article"], errata:[],
+    title:"Lungenrehabilitation in Nord-Carolina: Ländliche Gebiete 2-3× länger erreichbar, mit Armut gekoppelt",
+    sum:"Die Studie untersuchte geografische Disparitäten in der Erreichbarkeit von Lungenrehabilitationen für Patienten mit idiopathischer Lungenfibrose und deren Zusammenhang mit sozialer Verletzlichkeit in 243 Census Tracts.",
+    result:"Erhebliche regionale Variation in Erreichbarkeit; ländliche und periphere Gebiete mit längerer Fahrzeit und Fahrdistanz. Lee's bivariater räumlicher Zusammenhang identifizierte Cluster, in denen schlechtere Erreichbarkeit räumlich mit höheren Mortalitätsraten und höherer sozialer Verletzlichkeit koinzidierte. MGWR zeigte, dass Verletzlichkeitsindikatoren (z.B. Mobilheime, Minderheitenbevölkerung) auf unterschiedlichen räumlichen Skalen unterschiedlich mit Erreichbarkeit assoziiert waren.",
+    transfer:"USA, North Carolina; räumliche Skaleneffekte relevant für deutsche Planungsregionen, aber Sozialindizes unterscheiden sich"
+  },
+  {
+    journal:"BMJ Open", year:"2026", pmid:"43243288",
+    author:"Singh P et al.", pubdate:"26.12.2026",
+    added:"26.12.2026", doi:"10.1136/bmjopen-2026-120341",
+    pubtype:["Journal Article"], errata:[],
+    title:"Kinderversorgung in England: Fachkräfte um 28% gesunken, regionale Variation vervielfacht",
+    sum:"Die Studie analysierte Quartalsstatistiken des NHS 2011-2023 zu Fachkräften in Gemeinde-Gesundheitsdiensten für Kinder und Jugendliche in England und verband Versorgungstrends mit Deprivation und Ruralität.",
+    result:"Die bevölkerungsgerechte Fachkraft-Quote (pro 100.000 Einwohner 0-18 J.) sank von 2011-2023 um 28,4%; Joinpoint-Regression zeigte Anstieg bis 2016 Q1 (+0,3% pro Quartal), dann Rückgang (-1,7% pro Quartal). Regionale Variation stieg auf das Dreifache; Südwesten minus 55,9%, Südosten minus 15,2%. Regionen mit höherer Deprivation hatten signifikant mehr Fachkräfte (r=0,76; p&lt;0,01). Sinkende Kapazität steht im Widerspruch zum NHS-Ziel der Gemeinde-Schwerpunktversorgung.",
+    transfer:"England NHS-Daten; Bedarfsplanung und Fachkräfteverteilung relevant, aber zentrales Gesundheitssystem unterscheidet sich von deutscher Selbstverwaltung"
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43247222",
+    author:"Zawadzki M et al.", pubdate:"11.12.2026",
+    added:"28.12.2026", doi:"10.3389/fpubh.2026.2053660",
+    pubtype:["Journal Article"], errata:[],
+    title:"Ambulanzeneinsätze in Polen: Entfernung zu Notfallversorgung erklärt nur 8% der regionalen Unterschiede",
+    sum:"Die Studie analysierte 486.682 Rettungseinsätze in Ostpolen 2020-2022 und untersuchte, ob die Entfernung zu Notfall- und Hausarztpraxen die geografischen Unterschiede bei Rettungsanforderungen erklärt.",
+    result:"Regionen mit Entfernung ≥15 Min zu Notfallversorgung hatten 8% mehr Einsätze Priorität 2 pro Einwohner (RR 1,08; 95%-KI 1,04-1,12), aber keine signifikant mehr Priorität-1-Einsätze. Der Unterschied war modellabhängig und wuchs nicht linear mit Entfernung. Die geografischen Unterschiede sind daher nicht primär durch Erreichbarkeit zu erklären; stattdessen variierten Einsatzorte mit Bevölkerungsbewegung zwischen Stadt und Land.",
+    transfer:"Polen, ähnliche ländliche Dispersion und Rettungsdienste wie Deutschland"
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43247752",
+    author:"Mahmoud EH et al.", pubdate:"11.12.2026",
+    added:"28.12.2026", doi:"10.3389/fpubh.2026.1984174",
+    pubtype:["Journal Article", "Review"], errata:[],
+    title:"Geflüchtete Frauen in Norwegen: Begrenzte Sprachdolmetscher und fragmentierte Koordination schließen von Vorsorge aus",
+    sum:"Narrative Übersichtsarbeit, die 19 empirische Studien aus Norwegen zur Frage synthesiert, wie Kommunikationspraxis und lokale Organisationsbedingungen die Inanspruchnahme von Mutter-Kind-Gesundheitsservices durch geflüchtete Frauen prägen.",
+    result:"Zentrale Befunde: Begrenzte Sprachkompetenz, fehlende professionelle Dolmetscher, niedrige Gesundheitskompetenz und kulturell nicht angepasste Kommunikation assoziiert mit Schwierigkeiten bei Navigationsfähigkeit, Informationsverständnis und Mitsprache. Höhere Vertrauenszahlen, besseres Verständnis und stärkere Beteiligung bei relationaler Kommunikation, professionellen Dolmetschern, Kontinuität, kulturell angepasster Information und Hausbesuchen. Organisatorische/Führungsbedingungen (Dolmetscher, Konsultationszeit, Kontinuität, Fachkompetenz) prägten, ob Unterstützung konsistent verfügbar ist; wo fragmentiert oder individuell abhängig, persistierten Ungleichheiten.",
+    transfer:"Norwegen mit vergleichbarem Sozialversicherungssystem; Erkenntnisse zu sektorenübergreifender Koordination und Sprachdolmetschern übertragbar"
+  },
+  {
+    journal:"Epidemiol Prev", year:"2026", pmid:"43230652",
+    author:"Crotti G et al.", pubdate:"Nov. 2026",
+    added:"23.12.2026", doi:"10.19191/EP26.6.A1010.117",
+    pubtype:["English Abstract", "Journal Article"], errata:[],
+    title:"Erreichbarkeit von Gesundheitszentren im Bergamo: 19-37% der Gemeinden unterversorgt",
+    sum:"Die Studie angewandte räumliche Analysemethoden (2SFCA und Gaussian E2SFCA) auf die Erreichbarkeit von 243 Gemeinden in der Lombardei zu Gemeinde-Gesundheitszentren, um regionale Disparitäten zu identifizieren.",
+    result:"Durchschnittlicher Erreichbarkeitsindex 0,956-0,958; mit Standard-2SFCA waren 42,4% der Gemeinden und 19,2% der Einwohner unter Index 0,75 (unterversorgt), mit Gaussian-Methode 49,0% und 29,8%. Positive räumliche Autokorrelation (Morans I 0,744-0,769) deutet auf räumliche Cluster hin: 19-37 Low-Low-Gemeinden je nach Methode. LISA-Analyse identifizierte lokal bedeutsame Hotspots schlechter und guter Erreichbarkeit.",
+    transfer:"Italien, ähnliche Sozialversicherung; Methode auch auf deutsche Bedarfsplanungsregionen anwendbar"
+  },
+  {
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43235366",
+    author:"Engen T et al.", pubdate:"03.10.2026",
+    added:"23.12.2026", doi:"10.1186/s12913-026-15772-9",
+    pubtype:["Journal Article"], errata:[],
+    title:"Begleitende Hebammen beim Transport in der Geburtshilfe: Isolation und fehlende Unterstützung",
+    sum:"Qualitative Studie mit 8 norwegischen Hebammen, die Schwangere bei Transporten &gt;90 Min zum Geburtsort begleiten, zur Erfahrung von Zentralisierung und Begleittest bei Geburten vor Ankunft.",
+    result:"Vier Kernthemen: (1) Entscheidungsfindung in Isolation – Hebammen fühlten sich in Notfällen oft allein; (2) Starke Berufsidentität – Hebammen sahen sich als wesentlich für kompetente Versorgung; (3) Praktische/organisatorische Belastung – Unsicherheit über Schichtverlauf als stressig empfunden; (4) Empowerment trotz Herausforderung – Unkomplizierte außerklinische Geburten teilweise als empowernd, aber auch als belastend. Hebammen fragten, ob Entscheidungsträger Zentralisierungsfolgen verstehen.",
+    transfer:"Norwegen, ähnliche Zentralisierung von Geburtsabteilungen wie in Deutschland; qualitativ, aber Begleitmodell auch hier diskutiert"
+  },
+];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
@@ -2444,15 +2505,21 @@ const RADAR_FRISTEN = [];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "";
+const ZUL_STAND = "01.01.2027";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
+const ZUL_ZULASSUNG = 0;
+const ZUL_FDA = 0;
+const ZUL_DIGA = 0;
 // === ZULASSUNG-BLOCK-ENDE ===
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "27. Dec. 2026, 15:42 Uhr";
-const NEWS = [];
+const NEWS_STAND = "02.01.2027";
+const NEWS = [
+  {titel:"FinanzKommission Gesundheit: OptiMedis begrüßt Empfehlung 42 zu Regionalen Versorgungsaufträge", datum:"2026-12-16", url:"https://www.monitor-versorgungsforschung.de/news/finanzkommission-gesundheit-optimedis-begruesst-empfehlung-42-zu-regionalen-versorgungsauftraege/"},
+  {titel:"FinanzKommission Gesundheit: DEKV begrüßt Kurswechsel bei Vorhaltefinanzierung", datum:"2026-12-16", url:"https://www.monitor-versorgungsforschung.de/news/finanzkommission-gesundheit-dekv-begruesst-kurswechsel-bei-vorhaltefinanzierung/"},
+];
 // === NEWS-BLOCK-ENDE ===
 
 // Fremde Pressemeldungen zum Thema — taeglich von scripts/newsfeed.py
